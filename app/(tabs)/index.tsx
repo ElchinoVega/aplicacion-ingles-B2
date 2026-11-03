@@ -28,6 +28,7 @@ export default function HomeScreen() {
   return (
     <SafeAreaView style={styles.safe}>
       <View style={styles.dateRow}>
+        <Text style={styles.greeting}>¡Hola! Vamos por el B2 💪</Text>
         <Text style={styles.dateText}>{dateStr.charAt(0).toUpperCase() + dateStr.slice(1)}</Text>
       </View>
       <XPProgressBar />
@@ -53,6 +54,7 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: COLORS.paper },
   dateRow: { paddingHorizontal: 16, paddingTop: 12, paddingBottom: 4 },
+  greeting: { fontSize: 20, fontWeight: '700', color: COLORS.ink, marginBottom: 2 },
   dateText: { fontSize: 14, color: COLORS.muted, fontWeight: '600' },
   grid: { padding: 10, paddingBottom: 20 },
 });
